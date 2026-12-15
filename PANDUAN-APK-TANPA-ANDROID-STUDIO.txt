@@ -1,0 +1,9 @@
+MEMBUAT APK TANPA ANDROID STUDIO (dibangun gratis oleh GitHub, cukup browser)
+
+1. Buat akun gratis di github.com (lewat HP juga bisa).
+2. Klik tanda + di kanan atas > New repository. Beri nama teka-teki-arena, pilih Public, lalu Create repository.
+3. Ekstrak zip ini. Di halaman repository klik "uploading an existing file", lalu seret SEMUA isi folder TekaTekiArena (termasuk folder tersembunyi .github, app, gradle, dan file gradlew). Klik Commit changes.
+   Catatan: folder .github harus ikut. Kalau tidak bisa terpilih di browser, upload lewat laptop dengan menyeret folder langsung.
+4. Buka tab Actions. Proses "Build APK" jalan otomatis, tunggu sekitar 3 sampai 6 menit sampai ada tanda centang hijau.
+5. Klik proses itu, lalu di bagian Artifacts unduh Teka-Teki-Arena-apk. Ekstrak, di dalamnya ada app-debug.apk.
+6. Kirim ke HP dan pasang (izinkan sumber tidak dikenal).

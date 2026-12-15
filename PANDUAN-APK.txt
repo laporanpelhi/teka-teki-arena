@@ -1,0 +1,13 @@
+MEMBUAT APK TEKA-TEKI ARENA (Windows, laptop i3 8GB)
+
+1. Unduh dan pasang Android Studio (gratis): developer.android.com/studio
+   Saat pemasangan biarkan pilihan standar (Android SDK ikut terpasang). Butuh internet dan ruang kosong sekitar 8 GB.
+2. Ekstrak zip ini. Di Android Studio pilih File > Open, lalu pilih folder TekaTekiArena.
+3. Tunggu "Gradle sync" selesai (pertama kali bisa 5 sampai 15 menit karena mengunduh). Kalau muncul tawaran memasang SDK 34, klik Install.
+4. Buat APK: menu Build > Build Bundle(s) / APK(s) > Build APK(s).
+5. Setelah selesai, klik "locate" di pojok kanan bawah. File ada di:
+   app\build\outputs\apk\debug\app-debug.apk
+6. Kirim app-debug.apk ke HP (kabel USB, WhatsApp atau Google Drive), buka, lalu izinkan "pasang dari sumber tidak dikenal". Setelah itu bisa dibagikan ke HP lain dengan cara yang sama.
+
+Mengganti isi game: ganti app\src\main\assets\index.html dengan versi baru lalu ulangi langkah 4.
+Aplikasi berjalan layar penuh landscape dan bisa dimainkan tanpa internet. Tombol kembali menyembunyikan aplikasi.
